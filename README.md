@@ -90,6 +90,10 @@ Each script describes itself in its first lines, with the command that runs it.
   are not part of this repository.
 - `tools/store_candidates.jl` writes the parameter sets into the database of the local copy of Clapeyron.jl.
 
+## Acknowledgements
+
+Funding, software and the assistance of Claude Code: see [acknowledgements.md](acknowledgements.md).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
