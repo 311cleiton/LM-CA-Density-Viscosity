@@ -1,0 +1,26 @@
+# Data and results: not in this repository until the article is published
+CSV/
+figs/
+logs/
+report/
+manuscript/figures/data/
+manuscript/figures/figure_data/
+*.csv
+*.xlsx
+*.tif
+*.png
+*.pdf
+*.docx
+
+# Julia: the Manifest files point to a local copy of Clapeyron.jl
+Manifest.toml
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

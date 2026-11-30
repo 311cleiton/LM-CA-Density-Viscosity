@@ -1,0 +1,7 @@
+# The scripts were written with mixed line endings (CRLF and LF). The repository keeps LF, which run_all.sh needs.
+* text=auto eol=lf
+*.jl text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
