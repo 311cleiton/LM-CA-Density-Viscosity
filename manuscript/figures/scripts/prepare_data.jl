@@ -81,6 +81,39 @@ const COPIES = [
         "Pressure effect that the relation of entropy scaling predicts for the scan fits within the second density " *
         "tolerance, the groups and the promising sets (check across the scan; added 2026-11-24 for Section 4.5 and " *
         "Fig. S7 of the manuscript)"),
+    # added 2026-11-30 for manuscript v03 (group 17, reports/2026-11-30-TODO-manuscript-v03-LM-CA.md)
+    "terms_cv_assoc.csv" => ("$SAFT/CSV/terms_cv_assoc.csv",
+        "C_V of the association term of each parameter set against temperature, isochoric and along 0.1 MPa (v03, the " *
+        "maxima of the heat capacity of bond breaking)"),
+    "typical_sets.csv" => ("$SAFT/CSV/typical_sets.csv",
+        "Sets with chemically typical association: LM with the bonding volume of the alcohols, CA free or with that of COOH " *
+        "(v03, task 2.1, saft/tools/typical_assoc.jl)"),
+    "cross_rule_sets.csv" => ("$SAFT/CSV/cross_rule_sets.csv",
+        "The four sets refitted with the geometric mean of the association energies (v03, task 2.2, saft/tools/cross_rule.jl)"),
+    "cross_rule_eval.csv" => ("$SAFT/CSV/cross_rule_eval.csv",
+        "Starts 1-1024 of the scan fitted with the geometric mean of the association energies, evaluated (v03, task 2.2)"),
+    "class_discrimination.csv" => ("$SAFT/CSV/class_discrimination.csv",
+        "Solid-liquid equilibrium of Martins et al., kappa_T against Sas et al. at 5 and 60 MPa and the excess enthalpy, " *
+        "for the eligible scan sets and the parameter sets (v03, task 2.4, saft/tools/class_discrimination.jl)"),
+    "entropy_terms.csv" => ("$ESF/CSV/entropy_terms.csv",
+        "Entropy of the four terms of SAFT-VR Mie and its derivatives at 2.55 MPa (v03, task 2.3, tools/entropy_terms.jl)"),
+    "activation_ratio.csv" => ("$ESF/CSV/activation_ratio.csv",
+        "E_V/E_p and the density-scaling exponents of the viscosity at each state (v03, task 2.5, tools/activation_ratio.py)"),
+    "two_entropy.csv" => ("$ESF/CSV/two_entropy.csv",
+        "Scaling with s_res + (w - 1) S_assoc: w fitted to one mixture, the other predicted (v03, task 2.6, tools/two_entropy.py)"),
+    "extra_sets_effect.csv" => ("$ESF/CSV/extra_sets_effect.csv",
+        "Pressure effect predicted for the sets of tasks 2.1 and 2.2 (v03, tools/extra_sets_effect.jl)"),
+    "generality_test.csv" => ("$ESF/generality/generality_test.csv",
+        "The relation of entropy scaling applied to reference fluids of the NIST WebBook (v03, task 2.8, generality/generality_test.py)"),
+    "stejfa_check.csv" => ("$ESF/CSV/stejfa_check.csv",
+        "The calorimetric c_p,res and the effect it predicts, with the ideal-gas C_p of LM from Joback's method and from " *
+        "Stejfa et al. (2019) (v03 update, task 2.9, tools/stejfa_check.py)"),
+    "stejfa_check_summary.csv" => ("$ESF/CSV/stejfa_check_summary.csv",
+        "Summary of the same check: C_p,m of the sets, the slopes of the eligible sets by class, the calorimetric route " *
+        "(v03 update, task 2.9, tools/stejfa_check.py)"),
+    "cp_curves.csv" => ("$SAFT/CSV/cp_curves.csv",
+        "C_p,m against temperature of the four parameter sets and set T, with the data of Bergua et al. (v03, second " *
+        "update: Fig. 3a, b; tools/cp_curves.jl)"),
 ]
 
 function main()
